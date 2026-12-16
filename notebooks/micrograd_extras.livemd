@@ -22,7 +22,7 @@ micrograd_ex_path =
     Could not locate the MicrogradEx Mix project.
 
     Set MICROGRAD_EX_PATH to the repository path, for example:
-    /home/home/p/g/n/learning/micrograd_ex
+    /path/to/micrograd_ex
     """
 
 Mix.install([
